@@ -1,11 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mentions légales — Les Pieds dans la Terre</title>
+    <link rel="icon" href="assets/favicons/icône_logo-soleil.svg" type="image/svg+xml">
 </head>
 <body>
-    
+    <header>
+        <a href="index.html" aria-label="Les Pieds dans la Terre, accueil">
+            <img src="assets/icons/logo-soleil.svg" alt="">
+            <span>Les Pieds dans la Terre</span>
+        </a>
+        <button type="button" popovertarget="site-menu" aria-controls="site-menu" aria-label="Ouvrir le menu">☰</button>
+    </header>
+
+    <div id="site-menu" popover>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <button type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="producteurs.html">Les producteurs</a></li>
+                <li><a href="l-amap.html">L’AMAP</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main></main>
+
+    <footer>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+            <address>Préau de l’école des Cerisiers<br>5 rue des Griottiers, 25230 Seloncourt</address>
+        </div>
+        <div>
+            <h2>Nous retrouver</h2>
+            <p>Distribution chaque jeudi<br>18 h – 19 h 30</p>
+            <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br><a href="tel:+33353010066">03 53 01 00 66</a></p>
+        </div>
+        <nav aria-label="Navigation de pied de page">
+            <a href="producteurs.html">Les producteurs</a>
+            <a href="l-amap.html">L’AMAP</a>
+            <a href="contact.html">Contact et adhésion</a>
+        </nav>
+        <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </footer>
 </body>
 </html>
