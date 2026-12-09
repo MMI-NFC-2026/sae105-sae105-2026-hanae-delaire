@@ -146,35 +146,6 @@
         </nav>
         <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
     </footer>
-    <script>
-        const producerCarousel = document.querySelector("#producer-carousel");
-        const producerCards = [...producerCarousel.querySelectorAll("article")];
-        const producerCarouselStatus = document.querySelector("#producer-carousel-status");
-        const producerCarouselGap = parseFloat(getComputedStyle(producerCarousel).columnGap);
-
-        const updateProducerCarouselStatus = () => {
-            const cardStep = producerCards[0].getBoundingClientRect().width + producerCarouselGap;
-            const currentIndex = Math.min(
-                producerCards.length - 1,
-                Math.round(producerCarousel.scrollLeft / cardStep)
-            );
-            producerCarouselStatus.textContent = `${currentIndex + 1} / ${producerCards.length}`;
-        };
-
-        producerCarousel.addEventListener("scroll", updateProducerCarouselStatus, { passive: true });
-
-        document.querySelectorAll("[data-carousel-direction]").forEach((button) => {
-            button.addEventListener("click", () => {
-                producerCarousel.scrollBy({
-                    left: Number(button.dataset.carouselDirection)
-                        * (producerCards[0].getBoundingClientRect().width + producerCarouselGap),
-                    behavior: "instant"
-                });
-                updateProducerCarouselStatus();
-            });
-        });
-
-        updateProducerCarouselStatus();
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
