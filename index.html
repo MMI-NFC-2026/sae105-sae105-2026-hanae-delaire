@@ -5,6 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Les pieds dans la Terre</title>
     <link rel="icon" href="assets/favicons/icône_logo-soleil.svg" type="image/svg+xml">
+    <style>
+        #producer-carousel-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            max-width: 760px;
+        }
+
+        #producer-carousel {
+            display: flex;
+            flex: 1;
+            min-width: 0;
+            gap: 12px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            scroll-snap-type: x mandatory;
+        }
+
+        #producer-carousel article {
+            flex: 0 0 240px;
+            scroll-snap-align: start;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #producer-carousel {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -48,34 +77,38 @@
             <p>Six fermes, toutes à moins de 20 km de Seloncourt. Vous choisissez les contrats qui vous conviennent.</p>
             <a href="producteurs.html">Voir les 6 producteurs</a>
 
-            <div>
-                <article>
-                    <a href="ferme-du-grand-jardin.html">
-                        <img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Légumes frais cultivés à la ferme" width="240">
-                        <p>Légumes</p>
-                        <h3>La Ferme du Grand Jardin</h3>
-                        <p>Bavans · 10 km</p>
-                        <p>Agriculture biologique</p>
-                    </a>
-                </article>
-                <article>
-                    <a href="verger-des-cotes.html">
-                        <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Caisses de pommes dans le verger" width="240">
-                        <p>Fruits</p>
-                        <h3>Le Verger des Côtes</h3>
-                        <p>Hérimoncourt · 4 km</p>
-                        <p>Agriculture biologique</p>
-                    </a>
-                </article>
-                <article>
-                    <a href="producteurs.html">
-                        <img src="assets/medias/item-3-les-poules-de-melanie.webp" alt="Poules en plein air dans un pré" width="240">
-                        <p>Œufs</p>
-                        <h3>Les Poules de Mélanie</h3>
-                        <p>Abbévillers · 8 km</p>
-                        <p>Plein air, sans label</p>
-                    </a>
-                </article>
+            <div id="producer-carousel-controls" role="region" aria-label="Carrousel des producteurs">
+                <button type="button" data-carousel-direction="-1" aria-label="Producteur précédent">←</button>
+                <div id="producer-carousel" tabindex="0">
+                    <article>
+                        <a href="ferme-du-grand-jardin.html">
+                            <img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Légumes frais cultivés à la ferme" width="240">
+                            <p>Légumes</p>
+                            <h3>La Ferme du Grand Jardin</h3>
+                            <p>Bavans · 10 km</p>
+                            <p>Agriculture biologique</p>
+                        </a>
+                    </article>
+                    <article>
+                        <a href="verger-des-cotes.html">
+                            <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Caisses de pommes dans le verger" width="240">
+                            <p>Fruits</p>
+                            <h3>Le Verger des Côtes</h3>
+                            <p>Hérimoncourt · 4 km</p>
+                            <p>Agriculture biologique</p>
+                        </a>
+                    </article>
+                    <article>
+                        <a href="producteurs.html">
+                            <img src="assets/medias/item-3-les-poules-de-melanie.webp" alt="Poules en plein air dans un pré" width="240">
+                            <p>Œufs</p>
+                            <h3>Les Poules de Mélanie</h3>
+                            <p>Abbévillers · 8 km</p>
+                            <p>Plein air, sans label</p>
+                        </a>
+                    </article>
+                </div>
+                <button type="button" data-carousel-direction="1" aria-label="Producteur suivant">→</button>
             </div>
         </section>
 
@@ -132,5 +165,18 @@
         </nav>
         <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
     </footer>
+    <script>
+        const producerCarousel = document.querySelector("#producer-carousel");
+        const producerCard = producerCarousel.querySelector("article");
+
+        document.querySelectorAll("[data-carousel-direction]").forEach((button) => {
+            button.addEventListener("click", () => {
+                producerCarousel.scrollBy({
+                    left: Number(button.dataset.carouselDirection) * producerCard.getBoundingClientRect().width,
+                    behavior: "auto"
+                });
+            });
+        });
+    </script>
 </body>
 </html>
