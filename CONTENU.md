@@ -202,7 +202,7 @@ Chaque automne, Bernard ouvre son verger pour une journée de cueillette et de p
 - Fil d’Ariane : Accueil  /  L’AMAP
 - Titre : L’AMAP
 - Chapô : Créée en 2009, l’AMAP Les Pieds dans la Terre réunit 90 familles et six producteurs. Une association sans salarié, qui tient grâce à ses adhérents.
-- Vidéo : Une distribution du jeudi — 1 min 15, sous-titrée (à trouver sur Pexels, recherche : « farmers market vegetables people »)
+- Vidéo : Une distribution du jeudi — `assets/medias/distribution-jeudi.mp4` (10 s, 4K)
 
 **Notre histoire**
 
