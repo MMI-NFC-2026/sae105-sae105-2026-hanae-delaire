@@ -934,10 +934,104 @@ main > article > section[aria-labelledby="galerie"] p {
   margin: 0;
 }
 
+main > article > p > .photo-viewer-trigger,
+main > article > section[aria-labelledby="galerie"] .photo-viewer-trigger {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  text-align: left;
+  transition: none;
+}
+
+img[data-full-img] {
+  cursor: zoom-in;
+}
+
+main > article > p > .photo-viewer-trigger:hover,
+main > article > section[aria-labelledby="galerie"] .photo-viewer-trigger:hover {
+  background: transparent;
+  color: inherit;
+}
+
 main > article > section[aria-labelledby="galerie"] img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+#lightbox {
+  width: min(94vw, 72rem);
+  max-width: none;
+  max-height: 94dvh;
+  padding: var(--spacing-16);
+  border: 1px solid var(--border-on-dark);
+  border-radius: var(--radius-medium);
+  background: var(--surface-dark);
+  color: var(--surface-primary);
+}
+
+#lightbox[open] {
+  display: grid;
+  gap: var(--spacing-12);
+  animation: lightbox-zoom 600ms ease-out;
+}
+
+@keyframes lightbox-zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
+#lightbox::backdrop {
+  background: var(--surface-backdrop);
+  animation: lightbox-fade 300ms ease-out;
+}
+
+@keyframes lightbox-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+#lightbox .image-viewer-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-8);
+}
+
+#lightbox .image-viewer-controls button:disabled {
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+#lightbox > img {
+  width: 100%;
+  max-height: 76dvh;
+  object-fit: contain;
+}
+
+#lightbox .image-viewer-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--spacing-16);
+}
+
+#lightbox .image-viewer-caption p {
+  margin: 0;
+}
+
+#lightbox .image-viewer-caption [data-image-viewer-status] {
+  flex: 0 0 auto;
+  color: var(--surface-secondary);
+  font-size: var(--typography-size-small);
 }
 
 main > section[aria-labelledby="autre-producteur"] {
@@ -1442,6 +1536,7 @@ main:has(> section.not-found) {
   *::before,
   *::after {
     scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
 }

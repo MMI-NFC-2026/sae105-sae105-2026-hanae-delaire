@@ -50,7 +50,7 @@
                 <p>Sur trois hectares à Bavans, Amandine et Karim cultivent une quarantaine de légumes au fil de l’année, en agriculture biologique. Ils livrent l’AMAP depuis sa création.</p>
             </header>
 
-            <p><img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Un producteur porte une cagette remplie de légumes frais" width="320"></p>
+            <p><button class="photo-viewer-trigger" type="button" aria-label="Agrandir la photo : Un producteur porte une cagette remplie de légumes frais"><img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" data-full-img="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Un producteur porte une cagette remplie de légumes frais" width="320"></button></p>
             <p><small>Les serres de la ferme, en plein mois de janvier.</small></p>
 
             <section aria-labelledby="infos-pratiques">
@@ -87,8 +87,8 @@
 
             <section aria-labelledby="galerie">
                 <h2 id="galerie">En images</h2>
-                <p><img src="assets/medias/fiche-1-galerie-1.webp" alt="Un producteur porte une cagette de légumes récoltés" width="180"></p>
-                <p><img src="assets/medias/fiche-1-galerie-2.webp" alt="Deux producteurs près de leur camion et de leurs légumes" width="180"></p>
+                <p><button class="photo-viewer-trigger" type="button" aria-label="Agrandir la photo : Un producteur porte une cagette de légumes récoltés"><img src="assets/medias/fiche-1-galerie-1.webp" data-full-img="assets/medias/fiche-1-galerie-1.webp" alt="Un producteur porte une cagette de légumes récoltés" width="180"></button></p>
+                <p><button class="photo-viewer-trigger" type="button" aria-label="Agrandir la photo : Deux producteurs près de leur camion et de leurs légumes"><img src="assets/medias/fiche-1-galerie-2.webp" data-full-img="assets/medias/fiche-1-galerie-2.webp" alt="Deux producteurs près de leur camion et de leurs légumes" width="180"></button></p>
             </section>
         </article>
 
@@ -105,6 +105,19 @@
             </article>
         </section>
     </main>
+
+    <dialog id="lightbox" aria-label="Visionneuse de photos">
+        <div class="image-viewer-controls">
+            <button type="button" data-image-viewer-previous aria-label="Photo précédente">←</button>
+            <button type="button" data-image-viewer-next aria-label="Photo suivante">→</button>
+            <button type="button" data-image-viewer-close aria-label="Fermer la photo">×</button>
+        </div>
+        <img data-image-viewer-image alt="">
+        <div class="image-viewer-caption">
+            <p data-image-viewer-legend></p>
+            <p data-image-viewer-status aria-live="polite"></p>
+        </div>
+    </dialog>
 
     <footer>
         <div>
@@ -128,5 +141,6 @@
         </nav>
         <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
