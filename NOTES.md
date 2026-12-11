@@ -20,15 +20,16 @@ Le plus gros défi a été de créer une charte graphique à partir des deux pag
 
 ## L’accessibilité
 
-
+Ce projet m'a permis de mieux comprendre l'importance de l'accessibilité sur un site web. J'ai notamment fait attention à la lisibilité des textes, aux contrastes des couleurs et à la facilité de navigation. J'ai aussi compris qu'un site ne doit pas seulement être esthétique, il doit également être facile à utiliser par tous.
 
 ## Le poids des pages
 
-
+J'ai appris qu'il fallait faire attention au poids des images et des vidéos pour ne pas ralentir le chargement du site. Il est important de trouver le bon équilibre entre la qualité visuelle et les performances. C'est un point auquel je dois penser dès la conception des pages.
 
 ## Le JavaScript
 
+Le JavaScript m'a permis de découvrir comment rendre un site plus interactif. J'ai notamment compris son utilité pour faire fonctionner certains éléments comme les menus ou les boutons. C'est une partie qui demande encore de la pratique, car je ne suis pas toujours à l'aise avec le code et sa logique.
 
 ## L’IA
 
-
+J'ai utilisé l'intelligence artificielle pour m'aider à avancer sur le projet, notamment pour améliorer certains éléments de ma maquette et trouver des solutions à mes difficultés techniques. J'ai remarqué que plus mes demandes étaient précises, meilleurs étaient les résultats. Cela m'a fait gagner du temps, mais j'ai aussi compris qu'il était important de vérifier les propositions de l'IA et de ne pas les appliquer sans les comprendre.
