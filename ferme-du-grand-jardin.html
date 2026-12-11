@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ferme du Grand Jardin — Les Pieds dans la Terre</title>
+    <link rel="icon" href="assets/favicons/icône_logo-soleil.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" aria-label="Les Pieds dans la Terre, accueil">
+            <img src="assets/icons/logo-soleil.svg" alt="">
+            <span>Les Pieds dans la Terre</span>
+        </a>
+        <button type="button" popovertarget="site-menu" aria-controls="site-menu" aria-label="Ouvrir le menu">☰</button>
+    </header>
+
+    <div id="site-menu" popover>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <button type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="producteurs.html" aria-current="page">Les producteurs</a></li>
+                <li><a href="l-amap.html">L’AMAP</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="producteurs.html">Les producteurs</a></li>
+                <li aria-current="page">La Ferme du Grand Jardin</li>
+            </ol>
+        </nav>
+
+        <article>
+            <header>
+                <p>Légumes</p>
+                <h1>La Ferme du Grand Jardin</h1>
+                <p>Sur trois hectares à Bavans, Amandine et Karim cultivent une quarantaine de légumes au fil de l’année, en agriculture biologique. Ils livrent l’AMAP depuis sa création.</p>
+            </header>
+
+            <p><img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Un producteur porte une cagette remplie de légumes frais" width="320"></p>
+            <p><small>Les serres de la ferme, en plein mois de janvier.</small></p>
+
+            <section aria-labelledby="infos-pratiques">
+                <h2 id="infos-pratiques">Infos pratiques</h2>
+                <dl>
+                    <dt>Produits</dt>
+                    <dd>Légumes de saison, une quarantaine de variétés</dd>
+                    <dt>Distance</dt>
+                    <dd>10 km de Seloncourt</dd>
+                    <dt>Livraison</dt>
+                    <dd>Chaque jeudi, toute l’année</dd>
+                    <dt>Label</dt>
+                    <dd>Agriculture biologique</dd>
+                    <dt>Panier</dt>
+                    <dd>18&nbsp;€ la semaine, 25&nbsp;€ le grand panier</dd>
+                </dl>
+                <p><a class="button" href="contact.html">Demander un contrat</a></p>
+            </section>
+
+            <section aria-labelledby="saisons">
+                <h2 id="saisons">Au fil des saisons</h2>
+                <ul>
+                    <li><strong>Hiver :</strong> poireaux, choux, courges, carottes et panais</li>
+                    <li><strong>Printemps :</strong> salades, radis, épinards, premières fèves</li>
+                    <li><strong>Été :</strong> tomates, courgettes, haricots, poivrons</li>
+                    <li><strong>Automne :</strong> potimarrons, céleris, betteraves, pommes de terre</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="visite">
+                <h2 id="visite">Visiter la ferme</h2>
+                <p>Une journée portes ouvertes par saison, et un chantier participatif chaque printemps pour planter les tomates. Les enfants sont les bienvenus.</p>
+            </section>
+
+            <section aria-labelledby="galerie">
+                <h2 id="galerie">En images</h2>
+                <p><img src="assets/medias/fiche-1-galerie-1.webp" alt="Un producteur porte une cagette de légumes récoltés" width="180"></p>
+                <p><img src="assets/medias/fiche-1-galerie-2.webp" alt="Deux producteurs près de leur camion et de leurs légumes" width="180"></p>
+            </section>
+        </article>
+
+        <section aria-labelledby="autre-producteur">
+            <h2 id="autre-producteur">Un autre producteur&nbsp;?</h2>
+            <article>
+                <a href="verger-des-cotes.html">
+                    <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Des caisses de pommes dans le verger" width="240">
+                    <p>Fruits</p>
+                    <h3>Le Verger des Côtes</h3>
+                    <p>Hérimoncourt · 4 km</p>
+                    <p>Agriculture biologique</p>
+                </a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+            <address>Préau de l’école des Cerisiers<br>5 rue des Griottiers, 25230 Seloncourt</address>
+        </div>
+        <div>
+            <h2>Nous retrouver</h2>
+            <p>Distribution chaque jeudi<br>18 h – 19 h 30</p>
+            <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br><a href="tel:+33353010066">03 53 01 00 66</a></p>
+        </div>
+        <nav aria-label="Navigation de pied de page">
+            <a href="producteurs.html">Les producteurs</a>
+            <a href="l-amap.html">L’AMAP</a>
+            <a href="contact.html">Contact et adhésion</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </nav>
+        <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </footer>
+</body>
+</html>

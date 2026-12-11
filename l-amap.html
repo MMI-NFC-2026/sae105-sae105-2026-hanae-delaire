@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L’AMAP — Les Pieds dans la Terre</title>
+    <link rel="icon" href="assets/favicons/icône_logo-soleil.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" aria-label="Les Pieds dans la Terre, accueil">
+            <img src="assets/icons/logo-soleil.svg" alt="">
+            <span>Les Pieds dans la Terre</span>
+        </a>
+        <button type="button" popovertarget="site-menu" aria-controls="site-menu" aria-label="Ouvrir le menu">☰</button>
+    </header>
+
+    <div id="site-menu" popover>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <button type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="producteurs.html">Les producteurs</a></li>
+                <li><a href="l-amap.html" aria-current="page">L’AMAP</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="index.html">Accueil</a></li>
+                <li aria-current="page">L’AMAP</li>
+            </ol>
+        </nav>
+
+        <h1>L’AMAP</h1>
+        <p>Créée en 2009, l’AMAP Les Pieds dans la Terre réunit 90 familles et six producteurs. Une association sans salarié, qui tient grâce à ses adhérents.</p>
+
+        <section aria-labelledby="distribution">
+            <figure class="video-card">
+                <div class="video-card-image">
+                    <video controls playsinline preload="metadata" poster="assets/medias/item-4-le-fournil-de-joseph.webp" aria-label="Vidéo d’une distribution de l’AMAP">
+                        <source src="assets/medias/distribution-jeudi.mp4" type="video/mp4">
+                        Votre navigateur ne prend pas en charge la lecture des vidéos.
+                    </video>
+                </div>
+                <figcaption>
+                    <h2 id="distribution">Une distribution du jeudi</h2>
+                    <p>10 s · 4K</p>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section aria-labelledby="histoire">
+            <h2 id="histoire">Notre histoire</h2>
+            <p>Tout est parti d’une projection-débat sur les circuits courts, à la salle des fêtes de Seloncourt. À la sortie, une vingtaine de spectateurs ont décidé de créer une AMAP&nbsp;; trois mois plus tard, la première distribution avait lieu sous le préau de l’école.</p>
+            <p>Depuis, l’AMAP a aidé deux jeunes maraîchers à s’installer, en signant leurs premiers contrats avant même la première récolte. C’est le principe&nbsp;: partager le risque avec ceux qui produisent.</p>
+        </section>
+
+        <section class="amap-testimonial" aria-label="Témoignage d’une maraîchère">
+            <blockquote>«&nbsp;Le jour où la grêle a tout détruit, les adhérents ne m’ont pas demandé de rembourser. Ils sont venus replanter.&nbsp;»</blockquote>
+            <p>— Amandine, maraîchère à la Ferme du Grand Jardin</p>
+        </section>
+
+        <section aria-labelledby="equipe">
+            <h2 id="equipe">L’équipe</h2>
+            <ul>
+                <li><span>Odile Mougin</span><small>Présidente</small></li>
+                <li><span>Samir Kaci</span><small>Coordinateur des contrats</small></li>
+                <li><span>Léna Roy</span><small>Responsable des distributions</small></li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="partenaires">
+            <h2 id="partenaires">Nos partenaires</h2>
+            <ul>
+                <li>École des Cerisiers</li>
+                <li>Collectif Circuits Courts 25</li>
+                <li>Épicerie solidaire L’Escale</li>
+                <li>Jardins partagés de la Combe</li>
+            </ul>
+        </section>
+
+        <section id="contrats" aria-labelledby="contrats-titre">
+            <p>Printemps · Avril à juin</p>
+            <h2 id="contrats-titre">Les contrats de printemps</h2>
+            <p>Tarifs pour 13 distributions.</p>
+            <div class="table-scroll" tabindex="0" aria-label="Tableau des prix des contrats de printemps">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Contrat</th>
+                            <th scope="col">Producteur</th>
+                            <th scope="col">Par distribution</th>
+                            <th scope="col">Pour la saison</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Petit panier de légumes</th>
+                            <td>La Ferme du Grand Jardin</td>
+                            <td>12&nbsp;€</td>
+                            <td>156&nbsp;€</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grand panier de légumes</th>
+                            <td>La Ferme du Grand Jardin</td>
+                            <td>18&nbsp;€</td>
+                            <td>234&nbsp;€</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Œufs, 6 par semaine</th>
+                            <td>Les Poules de Mélanie</td>
+                            <td>2,40&nbsp;€</td>
+                            <td>31,20&nbsp;€</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pain, 1 kg par semaine</th>
+                            <td>Le Fournil de Joseph</td>
+                            <td>4,50&nbsp;€</td>
+                            <td>58,50&nbsp;€</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="payment-note">Le paiement se fait en un, trois ou six chèques, remis directement au producteur.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+            <address>Préau de l’école des Cerisiers<br>5 rue des Griottiers, 25230 Seloncourt</address>
+        </div>
+        <div>
+            <h2>Nous retrouver</h2>
+            <p>Distribution chaque jeudi<br>18 h – 19 h 30</p>
+            <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br><a href="tel:+33353010066">03 53 01 00 66</a></p>
+        </div>
+        <nav aria-label="Navigation de pied de page">
+            <a href="producteurs.html">Les producteurs</a>
+            <a href="l-amap.html">L’AMAP</a>
+            <a href="contact.html">Contact et adhésion</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </nav>
+        <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </footer>
+</body>
+</html>

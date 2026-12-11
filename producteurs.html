@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les producteurs — Les Pieds dans la Terre</title>
+    <link rel="icon" href="assets/favicons/icône_logo-soleil.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" aria-label="Les Pieds dans la Terre, accueil">
+            <img src="assets/icons/logo-soleil.svg" alt="">
+            <span>Les Pieds dans la Terre</span>
+        </a>
+        <button type="button" popovertarget="site-menu" aria-controls="site-menu" aria-label="Ouvrir le menu">☰</button>
+    </header>
+
+    <div id="site-menu" popover>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <button type="button" popovertarget="site-menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="producteurs.html" aria-current="page">Les producteurs</a></li>
+                <li><a href="l-amap.html">L’AMAP</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="index.html">Accueil</a></li>
+                <li aria-current="page">Les producteurs</li>
+            </ol>
+        </nav>
+
+        <h1>Nos producteurs</h1>
+        <p>Chaque ferme est visitée par l’association avant la signature des contrats. Les prix sont fixés ensemble, producteurs et adhérents, une fois par an.</p>
+
+        <form id="producer-filter">
+            <fieldset>
+                <legend>Filtrer les producteurs</legend>
+                <p>
+                    <label for="product-filter">Produit :</label>
+                    <select id="product-filter" name="produit">
+                        <option value="">Tous</option>
+                        <option value="legumes">Légumes</option>
+                        <option value="fruits">Fruits</option>
+                        <option value="oeufs">Œufs</option>
+                        <option value="pain">Pain</option>
+                        <option value="fromage">Fromage</option>
+                        <option value="miel">Miel</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="label-filter">Label :</label>
+                    <select id="label-filter" name="label">
+                        <option value="">Tous</option>
+                        <option value="bio">Agriculture biologique</option>
+                        <option value="nature-progres">Nature &amp; Progrès</option>
+                        <option value="sans-label">Sans label</option>
+                    </select>
+                </p>
+                <button type="submit">Filtrer</button>
+            </fieldset>
+        </form>
+
+        <p id="producer-count" aria-live="polite">6 producteurs partenaires</p>
+        <p id="no-producers" hidden>Aucun producteur ne correspond à ces filtres.</p>
+
+        <section id="producer-list" aria-label="Producteurs partenaires">
+            <article data-product="legumes" data-label="bio">
+                <a href="ferme-du-grand-jardin.html">
+                    <img src="assets/medias/item-1-la-ferme-du-grand-jardin.webp" alt="Un producteur porte une cagette remplie de légumes frais" width="240">
+                    <p>Légumes</p>
+                    <h2>La Ferme du Grand Jardin</h2>
+                    <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Bavans · 10 km</p>
+                    <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Agriculture biologique</p>
+                </a>
+            </article>
+            <article data-product="fruits" data-label="bio">
+                <a href="verger-des-cotes.html">
+                    <img src="assets/medias/item-2-le-verger-des-cotes.webp" alt="Des caisses de pommes dans le verger" width="240">
+                    <p>Fruits</p>
+                    <h2>Le Verger des Côtes</h2>
+                    <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Hérimoncourt · 4 km</p>
+                    <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Agriculture biologique</p>
+                </a>
+            </article>
+            <article data-product="oeufs" data-label="sans-label">
+                <img src="assets/medias/item-3-les-poules-de-melanie.webp" alt="Des poules en plein air dans un pré" width="240">
+                <p>Œufs</p>
+                <h2>Les Poules de Mélanie</h2>
+                <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Abbévillers · 8 km</p>
+                <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Plein air, sans label</p>
+            </article>
+            <article data-product="pain" data-label="bio">
+                <img src="assets/medias/item-4-le-fournil-de-joseph.webp" alt="Des pains de campagne sur une planche" width="240">
+                <p>Pain</p>
+                <h2>Le Fournil de Joseph</h2>
+                <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Seloncourt · 1 km</p>
+                <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Farines biologiques</p>
+            </article>
+            <article data-product="fromage" data-label="sans-label">
+                <img src="assets/medias/item-5-la-fromagerie-des-pres-hauts.webp" alt="Des meules de fromage en cave" width="240">
+                <p>Fromage</p>
+                <h2>La Fromagerie des Prés-Hauts</h2>
+                <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Blamont · 12 km</p>
+                <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Lait cru, sans label</p>
+            </article>
+            <article data-product="miel" data-label="nature-progres">
+                <img src="assets/medias/item-6-le-rucher-du-lomont.webp" alt="Des pots de miel et un cadre de ruche" width="240">
+                <p>Miel</p>
+                <h2>Le Rucher du Lomont</h2>
+                <p><img class="producer-card-icon" src="assets/icons/lieu.svg" alt="">Pont-de-Roide · 15 km</p>
+                <p><img class="producer-card-icon" src="assets/icons/distinction.svg" alt="">Nature &amp; Progrès</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <a href="index.html">
+                <img src="assets/icons/logo-soleil.svg" alt="">
+                <span>Les Pieds dans la Terre</span>
+            </a>
+            <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+            <address>Préau de l’école des Cerisiers<br>5 rue des Griottiers, 25230 Seloncourt</address>
+        </div>
+        <div>
+            <h2>Nous retrouver</h2>
+            <p>Distribution chaque jeudi<br>18 h – 19 h 30</p>
+            <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a><br><a href="tel:+33353010066">03 53 01 00 66</a></p>
+        </div>
+        <nav aria-label="Navigation de pied de page">
+            <a href="producteurs.html">Les producteurs</a>
+            <a href="l-amap.html">L’AMAP</a>
+            <a href="contact.html">Contact et adhésion</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </nav>
+        <p>© 2027 Les Pieds dans la Terre — association loi 1901</p>
+    </footer>
+    <script>
+        const producerFilter = document.querySelector("#producer-filter");
+        const producerCards = [...document.querySelectorAll("#producer-list article")];
+        const producerCount = document.querySelector("#producer-count");
+        const noProducers = document.querySelector("#no-producers");
+
+        producerFilter.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const product = document.querySelector("#product-filter").value;
+            const label = document.querySelector("#label-filter").value;
+            let visibleCount = 0;
+
+            producerCards.forEach((card) => {
+                const matches = (!product || card.dataset.product === product)
+                    && (!label || card.dataset.label === label);
+                card.hidden = !matches;
+                if (matches) visibleCount += 1;
+            });
+
+            producerCount.textContent = `${visibleCount} producteur${visibleCount === 1 ? "" : "s"} partenaire${visibleCount === 1 ? "" : "s"}`;
+            noProducers.hidden = visibleCount !== 0;
+        });
+    </script>
+</body>
+</html>
